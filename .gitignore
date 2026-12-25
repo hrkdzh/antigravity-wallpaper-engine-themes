@@ -1,0 +1,16 @@
+# Generated user wallpapers, themes, state & logs (do not commit copyrighted workshop art)
+assets/
+themes/
+glass_settings.json
+themes_index.json
+tuner_mcp.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

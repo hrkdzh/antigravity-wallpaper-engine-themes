@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tuner": {
+      "command": "python",
+      "args": ["-u", "${PLUGIN_ROOT}/scripts/mcp_server.py"]
+    }
+  }
+}
